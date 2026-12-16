@@ -20,6 +20,10 @@
 
 当前仅支持明文 HTTP，不支持 TLS/HTTPS。
 
+## 下载
+
+Windows 和 Linux x86_64 的 UPX 压缩版本见 [Releases](https://github.com/13337356453/confscan/releases)。
+
 ## 构建
 
 ### Windows（MinGW）
